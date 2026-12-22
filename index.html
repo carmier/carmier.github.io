@@ -21,7 +21,7 @@
   --serif:"Songti SC","STSong",Georgia,"Times New Roman",serif;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:86px}
+html{scroll-behavior:smooth;scroll-padding-top:86px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{margin:0;color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.78;-webkit-font-smoothing:antialiased;overflow-x:clip;
   background-color:var(--bg);
   background-image:radial-gradient(circle at 88% 6%,rgba(235,196,204,.28),transparent 38%),
@@ -170,7 +170,9 @@ img,svg{display:block;max-width:100%}
 .filter-status b{font-family:var(--serif);font-size:18px;color:var(--accent)}
 .filter-right{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .search-inline{display:flex;align-items:center;gap:6px;border:1px solid var(--border);border-radius:999px;padding:6px 14px;background:var(--bg);color:var(--ink-3)}
-.search-inline input{border:0;background:transparent;outline:none;font:inherit;font-size:12.5px;color:var(--ink);width:150px}
+/* iOS Safari 在输入框字号 <16px 时会自动放大且不回缩，统一 16px 规避 */
+.search-inline input{border:0;background:transparent;outline:none;font:inherit;font-size:16px;line-height:1.4;color:var(--ink);width:140px}
+button,input,.filter-chip,.q-chip,.btn{touch-action:manipulation}
 .btn-clear{border:1px solid var(--border);background:transparent;border-radius:999px;padding:6px 12px;font-size:12px;color:var(--ink-3);font-weight:650}
 .btn-clear:hover{border-color:var(--accent);color:var(--accent)}
 .filter-line{display:grid;grid-template-columns:58px 1fr;gap:14px;align-items:start;padding-top:14px}
@@ -283,6 +285,9 @@ footer{padding:34px 0 50px;text-align:center;color:var(--ink-3);font-size:12px;b
   .index-board,.filter-panel{padding:20px 16px}
   .letter{padding:28px 20px}.wx-id{font-size:26px}.nav-cta{display:none}
   .filter-line{display:block}.filter-label{width:auto;padding-top:0;margin-bottom:8px}
+  .filter-right{width:100%}
+  .search-inline{flex:1;min-width:0}
+  .search-inline input{width:100%;min-width:0;font-size:16px}
 }
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
 
