@@ -85,7 +85,6 @@ img,svg{display:block;max-width:100%}
 .section-head{margin-bottom:34px}
 .section-title{font-family:var(--serif);font-size:clamp(28px,3.2vw,38px);line-height:1.28;margin:10px 0 10px;font-weight:700;letter-spacing:-.5px}
 .section-lead{color:var(--ink-2);font-size:14.5px;margin:0;max-width:660px}
-.teams-remark{display:inline-block;margin:14px 0 0;padding:6px 15px;border:1px dashed #E0C4C9;border-radius:999px;background:rgba(246,231,236,.55);font-size:12.5px;font-weight:650;color:var(--accent)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 24px;border-radius:999px;font-size:13.5px;font-weight:750;transition:.2s;border:1.5px solid transparent}
 .btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 16px rgba(142,74,94,.18)}
 .btn-primary:hover{background:var(--accent-d);transform:translateY(-2px);box-shadow:0 9px 20px rgba(142,74,94,.24)}
@@ -214,10 +213,10 @@ button,input,.filter-chip,.q-chip,.btn{touch-action:manipulation}
 
 /* ---------- 沟通原则 ---------- */
 .rules{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.rule{background:var(--surface);border:1px solid var(--border);border-top:3px solid var(--crayon);border-radius:var(--radius-md);padding:26px 24px;box-shadow:var(--shadow-sm)}
-.rule .r-n{font-family:var(--serif);font-size:30px;color:var(--crayon);line-height:1;margin-bottom:14px}
-.rule h3{margin:0 0 8px;font-size:16.5px;font-weight:750}
-.rule p{margin:0;font-size:13.5px;color:var(--ink-2);line-height:1.8}
+.rule{display:flex;align-items:center;gap:14px;background:var(--surface);border:1px solid var(--border);border-top:3px solid var(--crayon);border-radius:var(--radius-md);padding:22px 24px;box-shadow:var(--shadow-sm);transition:.2s}
+.rule:hover{transform:translateY(-2px);box-shadow:var(--shadow-md);border-color:#E2C6CE}
+.rule .r-n{font-family:var(--serif);font-size:30px;color:var(--crayon);line-height:1;flex:none}
+.rule h3{margin:0;font-size:16.5px;font-weight:750}
 
 /* ---------- CONTACT（信笺美学升级） ---------- */
 .letter{max-width:880px;margin:0 auto;background:linear-gradient(150deg,#FFFDFC 0%,#FDF4F4 62%,#FBF0EB 100%);border:1px solid #E4C7D0;border-radius:26px;box-shadow:0 20px 52px rgba(142,74,94,.11);padding:52px 58px;position:relative;overflow:hidden}
@@ -512,11 +511,11 @@ footer{padding:34px 0 50px;text-align:center;color:var(--ink-3);font-size:12px;b
 <section class="section" id="talk">
   <svg class="sketch sketch--rose sk-talk" viewBox="0 0 180 140" aria-hidden="true"><use href="#sk-petal"/></svg>
   <div class="wrap">
-    <div class="section-head"><span class="eyebrow">How We Talk</span><h2 class="section-title">聊的时候我在意什么</h2><p class="section-lead">不喊口号，说说我实际怎么聊。</p></div>
+    <div class="section-head"><span class="eyebrow">How We Talk</span><h2 class="section-title">聊的时候我在意什么</h2></div>
     <div class="rules">
-      <div class="rule reveal"><div class="r-n">01</div><h3>先听你做过什么</h3><p>从具体问题和你负责的那一段开始，不拿岗位清单里的关键词套人。方向是这么聊出来的。</p></div>
-      <div class="rule reveal"><div class="r-n">02</div><h3>给能用的横向信息</h3><p>同一条方法线上，不同团队的做法和差别，包括不那么好看的部分，我会照实说。</p></div>
-      <div class="rule reveal"><div class="r-n">03</div><h3>不合适会直说</h3><p>不硬推、不外传、不共享给第三方。可以先不透露姓名和现单位，也不用先附简历。</p></div>
+      <div class="rule reveal"><div class="r-n">01</div><h3>先听你做过什么</h3></div>
+      <div class="rule reveal"><div class="r-n">02</div><h3>给能用的横向信息</h3></div>
+      <div class="rule reveal"><div class="r-n">03</div><h3>不合适会直说</h3></div>
     </div>
   </div>
 </section>
